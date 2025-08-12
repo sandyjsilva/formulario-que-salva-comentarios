@@ -1,0 +1,111 @@
+/* Paleta de cores */
+:root {
+  --fundo-claro: #F8F5F0;
+  --fundo-secundario: #E5DCC8;
+  --texto-principal: #3E3B32;
+  --texto-secundario: #6B5E4F;
+  --destaque-primario: #A3B18A;
+  --destaque-secundario: #588157;
+  --alerta-suave: #C17F59;
+  --hover-detalhes: #DAD7CD;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--fundo-claro);
+  margin: 0;
+  padding: 0;
+  color: var(--texto-principal);
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: var(--fundo-secundario);
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+h1, h2 {
+  text-align: center;
+  color: var(--texto-principal);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid var(--hover-detalhes);
+  font-size: 1rem;
+  background: var(--fundo-claro);
+  color: var(--texto-principal);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+button {
+  background: var(--destaque-secundario);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--destaque-primario);
+}
+
+#comentarios {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.comentario {
+  background: var(--fundo-claro);
+  border-left: 5px solid var(--destaque-primario);
+  padding: 10px 15px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.comentario strong {
+  display: block;
+  color: var(--texto-principal);
+  margin-bottom: 5px;
+}
+
+.comentario small {
+  display: block;
+  color: var(--texto-secundario);
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+
+.btn-excluir {
+  background: var(--alerta-suave);
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.btn-excluir:hover {
+  background: #a86445; /* tom mais escuro do alerta */
+}
